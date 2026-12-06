@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0;
+}
+
+.container {
+    display: grid;
+    /* grid-template-columns: 1fr 2fr 1fr; */
+    /* grid-template-columns: auto auto; */
+    grid-template-columns: repeat(3, auto);
+    /* fr có thể hiểu là một phần của không gian có sẵn, 
+    1fr là 1 phần, 2fr là 2 phần, 3fr là 3 phần */
+
+    gap: 10px 20px;
+    /* gap là khoảng cách giữa các phần tử trong grid, 
+    có thể đặt theo px, em, rem, % hoặc fr */
+}
+
+.item {
+    background-color: aqua;
+    padding: 15px;
+    border: 2px solid black;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* .item1,
+.item6,
+.item8 {
+grid-column-start: 2;
+grid-column-end: 4;
+
+} */
+ .item1,
+.item6 {
+    grid-row-start: 1;
+    grid-row-end: 3;
+}
